@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Inter, IBM_Plex_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -92,6 +93,9 @@ const ORGANIZATION_JSON_LD = {
   },
 };
 
+/** Cloudflare Web Analytics site token (public by design — it only identifies the site). */
+const CF_BEACON_TOKEN = "e21d91eacd7248d7bbf40ae449c986e3";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -112,6 +116,15 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppButton />
+        {/* Cloudflare Web Analytics — production builds only, so local dev isn't counted. */}
+        {process.env.NODE_ENV === "production" && (
+          <Script
+            type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: CF_BEACON_TOKEN })}
+            strategy="afterInteractive"
+          />
+        )}
       </body>
     </html>
   );
