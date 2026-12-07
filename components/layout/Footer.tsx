@@ -11,9 +11,7 @@ export function Footer() {
         {/* link columns */}
         <div className="grid grid-cols-2 gap-10 pb-12 sm:grid-cols-4">
           <div className="col-span-2 sm:col-span-1">
-            <div className="inline-flex rounded-xl bg-white p-3 shadow-soft">
-              <BrandLogo variant="full" className="h-11" />
-            </div>
+            <BrandLogo variant="full" tone="reversed" className="h-24" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-graphite-400">
               Clinical-grade aligner treatment planning, white-label manufacturing, plan QC, and remote
               restorative CAD/CAM for dental professionals.

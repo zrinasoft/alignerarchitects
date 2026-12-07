@@ -3,7 +3,7 @@ import { Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
-import { DIFFERENTIATORS } from "@/lib/content";
+import { DIFFERENTIATORS, SITE } from "@/lib/content";
 
 export function WhyUs() {
   return (
@@ -12,7 +12,7 @@ export function WhyUs() {
         <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <div className="flex flex-col">
             <SectionHeading
-              eyebrow="Why AlignArchitect"
+              eyebrow={`Why ${SITE.name}`}
               title="Precision is a process, not a promise."
               lede="We pair clinical judgment with engineering discipline. The result is work you can stand behind — and clients can trust."
             />

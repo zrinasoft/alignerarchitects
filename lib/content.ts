@@ -1,5 +1,5 @@
 /**
- * Centralised site copy for AlignArchitect.
+ * Centralised site copy for AlignerArchitects.
  *
  * COPY RULE: only verified facts are stated as claims (10+ yrs, named partners,
  * the 4 services, the 3 audiences). Numbers we don't actually have yet use
@@ -8,7 +8,7 @@
  */
 
 export const SITE = {
-  name: "AlignArchitect",
+  name: "AlignerArchitects",
   tagline: "Precision digital dentistry & design",
   // Contact details — client-provided (2026-11-17).
   email: "info@alignerarchitects.com",
@@ -53,7 +53,7 @@ export const NAV: NavLink[] = [
 export const WHATSAPP = {
   label: "Chat with us on WhatsApp",
   /** Pre-filled first message when the chat opens. */
-  message: "Hi AlignArchitects, I'd like to discuss a case.",
+  message: "Hi AlignerArchitects, I'd like to discuss a case.",
 };
 
 export const HERO = {
@@ -75,10 +75,10 @@ export const HERO_FACTS: { value: string; label: string }[] = [
 export const SERVING = ["Dentists", "Orthodontists", "Dental labs", "Aligner brands"];
 
 export const INTRO = {
-  eyebrow: "About AlignArchitect",
+  eyebrow: "About AlignerArchitects",
   title: "Clinical judgment. Digital precision.",
   body: [
-    "AlignArchitect is a B2B digital-dentistry team. You send us scans and a prescription; we return design work you can put straight into your workflow — aligner setups, implant plans, crown & bridge, and dentures.",
+    "AlignerArchitects is a B2B digital-dentistry team. You send us scans and a prescription; we return design work you can put straight into your workflow — aligner setups, implant plans, crown & bridge, and dentures.",
     "Beyond design, we run white-label aligner manufacturing for brands and independent treatment-plan review for clinics and labs — with full visibility from intake to delivery.",
   ],
   points: [

@@ -39,12 +39,11 @@ band (`app/workflow/page.tsx`), the footer, and the contact page.
 ## Other pre-launch checklist
 - Domain: `SITE_URL` in `lib/seo.ts` is `https://alignerarchitects.com` (set 2026-12-07) — drives `metadataBase`, canonicals, OG URLs, sitemap, robots.
 - Add a real Open Graph / social share image (currently text metadata only).
-- **Brand name:** the client logo + both promo banners read **"AlignArchitects"** (plural), but the
-  site copy and metadata use **"AlignArchitect"** (singular), and the domain is `alignerarchitects.com` ("Aligner Architects") — decide
-  which is canonical and reconcile (the domain is the one piece outside the codebase).
-- Replace the **reconstructed** nav lockup `public/images/logo-horizontal.png` with an official
-  horizontal/transparent logo if the client has one; compress the promo banners to WebP and consider a
-  native, responsive rebuild of the "scan to smile" banner for small screens (see `ASSETS.md`).
+- **Brand name — resolved 2026-12-08:** the business is **"AlignerArchitects"** (matches the domain
+  `alignerarchitects.com`). `SITE.name`, the logo, favicons, OG image and both promo banners use it.
+- **Logo source:** the logo kit in `/brand` was built from a WhatsApp-compressed JPEG. Ask the client's
+  designer for a vector (SVG/AI) master and re-export from it (see `ASSETS.md`).
+- Consider a native, responsive rebuild of the "scan to smile" banners for small screens.
 - Confirm the "Collaborated with" partner mentions (Straumann/Zenyum/Softsmile) are cleared for public use.
 - Wire the contact form: `components/sections/ContactForm.tsx` → `submitConsultRequest()` (EmailJS
   recommended for a static host).

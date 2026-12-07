@@ -1,37 +1,46 @@
 import Link from "next/link";
 import Image from "next/image";
+import { SITE } from "@/lib/content";
 
 type BrandLogoProps = {
   /**
    * "horizontal" = symbol + wordmark side-by-side (the nav lockup);
-   * "full" = the stacked symbol-over-wordmark lockup (footer);
+   * "full" = the primary stacked lockup — symbol over wordmark over tagline;
    * "mark" = symbol only.
    */
   variant?: "horizontal" | "full" | "mark";
+  /** "reversed" = white "Aligner" + tagline, for dark backgrounds ("full" only). */
+  tone?: "color" | "reversed";
   /** sizing utilities applied to the image, e.g. "h-9" */
   className?: string;
   priority?: boolean;
 };
 
 const SRC = {
-  horizontal: { src: "/images/logo-horizontal.webp", width: 404, height: 80 },
-  full: { src: "/images/logo-trim.webp", width: 320, height: 224 },
-  mark: { src: "/images/logo-mark.png", width: 361, height: 338 },
+  horizontal: { src: "/images/brand/logo-horizontal.webp", width: 652, height: 96 },
+  full: { src: "/images/brand/logo-primary.webp", width: 500, height: 240 },
+  fullReversed: { src: "/images/brand/logo-primary-reversed.webp", width: 500, height: 240 },
+  mark: { src: "/images/brand/logo-mark.webp", width: 261, height: 160 },
 } as const;
 
 /**
- * The AlignArchitects brand logo (client-provided), linking home. Three crops of
- * the same source logo: `horizontal` (symbol + wordmark, for the nav bar where
- * width is available but height is tight), `full` (stacked lockup, for the footer
- * where there's vertical room), and `mark` (symbol only).
+ * The brand logo, linking home. Crops of the same master artwork (full kit in
+ * `/brand`): `horizontal` for the nav bar where width is available but height is
+ * tight, `full` where there's vertical room, and `mark` (symbol only).
  */
-export function BrandLogo({ variant = "horizontal", className = "", priority = false }: BrandLogoProps) {
-  const { src, width, height } = SRC[variant];
+export function BrandLogo({
+  variant = "horizontal",
+  tone = "color",
+  className = "",
+  priority = false,
+}: BrandLogoProps) {
+  const { src, width, height } =
+    variant === "full" && tone === "reversed" ? SRC.fullReversed : SRC[variant];
   return (
-    <Link href="/" aria-label="AlignArchitects — home" className="inline-flex items-center">
+    <Link href="/" aria-label={`${SITE.name} — home`} className="inline-flex items-center">
       <Image
         src={src}
-        alt="AlignArchitects"
+        alt={SITE.name}
         width={width}
         height={height}
         priority={priority}

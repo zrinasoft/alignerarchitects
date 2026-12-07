@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata, DEFAULT_DESCRIPTION } from "@/lib/seo";
+import { SITE } from "@/lib/content";
 import { Hero } from "@/components/sections/home/Hero";
 import { ServingStrip } from "@/components/sections/home/ServingStrip";
 import { IntroSplit } from "@/components/sections/home/IntroSplit";
@@ -32,8 +33,8 @@ export default function HomePage() {
       <WorkflowTeaser />
       <AudienceSplit />
       <PromoBanner
-        src="/images/clear-aligner-dental-hero-banner.png"
-        alt="AlignArchitects — from scan to smile: send us your scans and we design and deliver clear aligners, implants, crowns, and dentures."
+        src="/images/promo-scan-to-smile-wide.webp"
+        alt={`${SITE.name} — from scan to smile: send us your scans and we design and deliver clear aligners, implants, crowns, and dentures.`}
         width={1766}
         height={488}
       />

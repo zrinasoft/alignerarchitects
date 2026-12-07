@@ -1,4 +1,4 @@
-# AlignArchitect — Design System
+# AlignerArchitects — Design System
 
 **Concept:** precision engineering meets premium healthcare. **Photo-led and clearly sectioned.**
 Pages open on a dark photographic hero, and each following section changes background so the page

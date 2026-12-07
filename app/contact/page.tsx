@@ -62,7 +62,7 @@ export default function ContactPage() {
               </div>
 
               <p className="mt-8 text-sm text-graphite-500">
-                AlignArchitect is a B2B partner for dental professionals — we don&apos;t provide
+                {SITE.name} is a B2B partner for dental professionals — we don&apos;t provide
                 patient-facing care.
               </p>
             </Reveal>

@@ -1,6 +1,6 @@
-# AlignArchitect
+# AlignerArchitects
 
-Marketing website for **AlignArchitect** — a B2B **digital-dentistry** company (aligner treatment
+Marketing website for **AlignerArchitects** (formerly "AlignArchitect"; rebranded 2026-12) — a B2B **digital-dentistry** company (aligner treatment
 planning, CAD/CAM design, and manufacturing). Clients are **dentists, orthodontists, dental labs, and
 companies wanting private-label aligners** (not patients).
 
@@ -47,6 +47,7 @@ If it persists, also clear the dev cache: `rm -rf .next`.
 app/                  layout + 5 routes (/, /services, /workflow, /about, /contact)
 components/ui/        primitives (Button, Container, Eyebrow, SectionHeading, Reveal, Stat, YouTubeEmbed)
 components/graphics/  BrandLogo, ServiceGlyph, FramedImage
+brand/                logo kit masters (PNG: color / reversed / white / icon) — not deployed; see ASSETS.md
 components/layout/    Header, Footer
 components/sections/  PageHero, CTASection, ContactForm, PromoBanner, WorkflowTimeline, sections/home/*
 lib/content.ts        ALL site copy (single source of truth)

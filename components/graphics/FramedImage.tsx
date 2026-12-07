@@ -19,7 +19,7 @@ type FramedImageProps = {
 };
 
 /**
- * A photo wrapped in AlignArchitect's precision-instrument framing — rounded
+ * A photo wrapped in the site's precision-instrument framing — rounded
  * panel, hairline border, corner registration ticks, and an optional mono
  * caption tab. The image drifts slowly within the frame on scroll (parallax),
  * disabled under prefers-reduced-motion.

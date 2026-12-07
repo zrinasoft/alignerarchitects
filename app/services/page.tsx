@@ -9,7 +9,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { ServiceGlyph } from "@/components/graphics/ServiceGlyph";
 import { FramedImage } from "@/components/graphics/FramedImage";
 import { Button } from "@/components/ui/Button";
-import { SERVICES } from "@/lib/content";
+import { SERVICES, SITE } from "@/lib/content";
 
 export const metadata: Metadata = pageMetadata({
   title: "Services",
@@ -108,8 +108,8 @@ export default function ServicesPage() {
       </div>
 
       <PromoBanner
-        src="/images/alignarchitects-scan-to-smile-hero.png"
-        alt="AlignArchitects scan-to-smile process — send your scans, we design with precision and deliver custom aligners, plus implant, crown, and denture design."
+        src="/images/promo-scan-to-smile-steps.webp"
+        alt={`${SITE.name} scan-to-smile process — send your scans, we design with precision and deliver custom aligners, plus implant, crown, and denture design.`}
         width={1983}
         height={793}
       />

@@ -28,7 +28,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="A decade of precision, working quietly behind the profession."
-        lede={`AlignArchitect is a digital-dentistry partner helping dental professionals deliver predictable, high-quality outcomes. For ${SITE.yearsExperience} years we've planned aligner cases and designed restorations for dentists, labs, and brands — including collaborations with ${SITE.partners.join(", ")}.`}
+        lede={`${SITE.name} is a digital-dentistry partner helping dental professionals deliver predictable, high-quality outcomes. For ${SITE.yearsExperience} years we've planned aligner cases and designed restorations for dentists, labs, and brands — including collaborations with ${SITE.partners.join(", ")}.`}
         image={{
           src: "/images/dental-prosthetic-bridge-and-3d-model.webp",
           alt: "Precision 3D-printed dental arch model with a ceramic prosthetic set",
@@ -49,7 +49,7 @@ export default function AboutPage() {
                   of the plan decides the quality of the outcome.
                 </p>
                 <p>
-                  AlignArchitect was founded in {SITE.founded}, but our team carries more than a decade
+                  {SITE.name} was founded in {SITE.founded}, but our team carries more than a decade
                   of aligner treatment-planning experience — thousands of cases, from simple corrections
                   to complex orthodontic treatments, and collaborations with internationally recognised
                   names like {SITE.partners.join(", ")}.

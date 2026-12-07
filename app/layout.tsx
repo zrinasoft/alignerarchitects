@@ -61,10 +61,10 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false, email: false, address: false },
   icons: {
     icon: [
-      { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon/favicon-32x32.png?v=2", sizes: "32x32", type: "image/png" },
+      { url: "/favicon/favicon-16x16.png?v=2", sizes: "16x16", type: "image/png" },
     ],
-    apple: [{ url: "/favicon/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: "/favicon/apple-touch-icon.png?v=2", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/favicon/site.webmanifest",
 };
@@ -79,7 +79,7 @@ const ORGANIZATION_JSON_LD = {
   "@type": "Organization",
   name: SITE.name,
   url: SITE_URL,
-  logo: `${SITE_URL}/favicon/android-chrome-512x512.png`,
+  logo: `${SITE_URL}/favicon/android-chrome-512x512.png?v=2`,
   image: `${SITE_URL}/og-image.jpg`,
   description: DEFAULT_DESCRIPTION,
   email: SITE.email,

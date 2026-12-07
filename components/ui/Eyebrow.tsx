@@ -8,7 +8,7 @@ type EyebrowProps = {
   onDark?: boolean;
 };
 
-/** The mono spec-label eyebrow — AlignArchitect's precision signature. */
+/** The mono spec-label eyebrow — the site's precision signature. */
 export function Eyebrow({ children, className = "", marker = true, onDark = false }: EyebrowProps) {
   return (
     <span

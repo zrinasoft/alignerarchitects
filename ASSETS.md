@@ -1,4 +1,4 @@
-# AlignArchitect - Image Assets
+# AlignerArchitects - Image Assets
 
 ## Usage Guidelines for Claude
 
@@ -42,26 +42,35 @@ which stay in the repo as sources but aren't referenced).
 | `hexagonal-metal-mesh-pattern-closeup`          | Home → dark stats band texture (grayscale WebP)   |
 | `abstract-teal-fractal-burst-background`        | Contact hero (bg texture)                         |
 | `abstract-cyan-geometric-lines-background`      | Closing CTA band (texture)                        |
-| `logo` (client source, white bg)                | Brand logo — processed into the transparent crops below |
-| `logo-mark` (derived, transparent)              | Symbol crop — composited into the horizontal lockup |
-| `logo-horizontal` (derived, transparent)        | **Header** — symbol + "AlignArchitects" lockup (fits the nav bar) |
-| `logo-trim` (derived, transparent)              | **Footer** — full stacked lockup on a white chip (reads on dark) |
-| `clear-aligner-dental-hero-banner`              | **Home** → promo banner band before the CTA (links to contact) |
-| `alignarchitects-scan-to-smile-hero`            | **Services** → promo banner band before the CTA (links to contact) |
+| `brand/logo-horizontal` (WebP, transparent)    | **Header** — symbol + wordmark lockup (fits the nav bar) |
+| `brand/logo-primary-reversed` (WebP)            | **Footer** — stacked lockup + tagline, white "Aligner" for the dark footer |
+| `brand/logo-primary` (WebP, transparent)        | **Page loader** — stacked lockup + tagline |
+| `brand/logo-mark` (WebP, transparent)           | Symbol only (`BrandLogo variant="mark"`, currently unused) |
+| `promo-scan-to-smile-wide`                      | **Home** → promo banner band before the CTA (links to contact) |
+| `promo-scan-to-smile-steps`                     | **Services** → promo banner band before the CTA (links to contact) |
 
 > Photos render via `next/image` (config has `images.unoptimized` for static export, so files
 > are served at original size), which is why the pages reference the pre-shrunk WebP versions.
 
-> **Logo:** `logo.png` is the client's master logo (stacked lockup on a white background). It was
-> flood-filled to transparency with GraphicsMagick, then split/recomposited into `logo-mark.png`
-> (symbol), `logo-horizontal.png` (symbol + wordmark side-by-side, used in the nav), and
-> `logo-trim.png` (full stacked lockup, used in the footer). The old SVG `Wordmark` component was
-> removed and replaced by `graphics/BrandLogo.tsx`.
-> ⚠️ The logo and both banners spell the brand **"AlignArchitects"** (plural) while the rest of the
-> site copy uses **"AlignArchitect"** (singular) — reconcile before launch.
-> **Banners** (`clear-aligner-dental-hero-banner` 340 KB, `alignarchitects-scan-to-smile-hero` 488 KB)
-> have baked-in text: compress to WebP, and consider a native, responsive rebuild for small screens
-> where the baked text gets hard to read.
+> **Logo (rebrand 2026-12-08, "AlignerArchitects"):** the only source is a 1600×872 JPEG the client
+> sent over WhatsApp — there is no vector file. It was cut out to transparency, split into symbol /
+> wordmark / tagline, and recomposed into the kit in **`/brand`** (repo root, not deployed):
+>
+> | Folder | Use on | Files |
+> | --- | --- | --- |
+> | `brand/color/` | light backgrounds | `logo-primary` (stacked + tagline), `logo-stacked`, `logo-horizontal`, `logo-horizontal-tagline`, `wordmark`, `wordmark-tagline`, `mark` |
+> | `brand/reversed/` | dark backgrounds | same lockups with "Aligner" + tagline in white, symbol and "Architects" in colour |
+> | `brand/white/` | photos / single-colour print | everything in solid white |
+> | `brand/icon/` | app icon, avatars | white symbol on the blue→teal gradient, rounded and square, 1024px |
+>
+> The site serves small WebP crops of those from `public/images/brand/` via `graphics/BrandLogo.tsx`;
+> favicons in `public/favicon/` (and `app/favicon.ico`) are the gradient icon — the full symbol is too
+> detailed to read at 16px. Icon URLs carry `?v=2` to get past the 30-day `/favicon/*` cache.
+> If the client's designer can supply an **SVG/AI** master, re-export the kit from that.
+> **Banners** (`promo-scan-to-smile-wide`, `promo-scan-to-smile-steps`) are the client's artwork with
+> the old "AlignArchitects" logo painted out and the new one composited in (also on the aligner case),
+> saved as WebP. They still have baked-in text — consider a native, responsive rebuild for small
+> screens where it gets hard to read.
 
 ## What's Missing (add later)
 
@@ -148,19 +157,19 @@ which stay in the repo as sources but aren't referenced).
     "description": "Macro view of a hexagonal honeycomb-style mesh with a dense perforated texture, creating a striking geometric pattern across the frame. The mood is modern, industrial, and high-tech, with dominant black, silver, and cool metallic tones. It works well as an abstract website background, technology hero section, or futuristic design texture.",
     "tags": ["hexagonal-pattern", "metal-mesh", "abstract-background"]
   },
-  "./public/images/clear-aligner-dental-hero-banner.png": {
-    "filename": "clear-aligner-dental-hero-banner",
-    "description": "This promotional banner features a radiant, smiling woman alongside clear dental aligners, highlighting the AlignArchitects brand and their 'Scan to Smile' delivery service. The mood is professional, clean, and uplifting, utilizing a dominant color palette of crisp white and varying shades of trust-inspiring blue. Its wide horizontal format, service icons, and clear value propositions make it perfectly suited for a website hero section or primary promotional banner.",
+  "./public/images/promo-scan-to-smile-wide.webp": {
+    "filename": "promo-scan-to-smile-wide",
+    "description": "This promotional banner features a radiant, smiling woman alongside clear dental aligners, highlighting the AlignerArchitects brand and their 'Scan to Smile' delivery service. The mood is professional, clean, and uplifting, utilizing a dominant color palette of crisp white and varying shades of trust-inspiring blue. Its wide horizontal format, service icons, and clear value propositions make it perfectly suited for a website hero section or primary promotional banner.",
     "tags": ["clear aligners", "dental services", "hero banner"]
   },
-  "./public/images/alignarchitects-scan-to-smile-hero.png": {
-    "filename": "alignarchitects-scan-to-smile-hero",
-    "description": "This image, referenced as Banner (2).png, is a clean and professional hero banner for AlignArchitects featuring a smiling woman alongside a clear aligner case. The dominant white and blue color palette establishes a trustworthy, optimistic tone while clearly illustrating a four-step dental aligner delivery process. Its wide, information-rich layout makes it perfectly suited for a primary website hero section or promotional banner.",
+  "./public/images/promo-scan-to-smile-steps.webp": {
+    "filename": "promo-scan-to-smile-steps",
+    "description": "This image, referenced as Banner (2).png, is a clean and professional hero banner for AlignerArchitects featuring a smiling woman alongside a clear aligner case. The dominant white and blue color palette establishes a trustworthy, optimistic tone while clearly illustrating a four-step dental aligner delivery process. Its wide, information-rich layout makes it perfectly suited for a primary website hero section or promotional banner.",
     "tags": ["clear aligners", "dental services", "hero banner"]
   },
-  "./public/images/logo.png": {
-    "filename": "logo",
-    "description": "This image is main site logo.",
+  "./public/images/brand/logo-primary.webp": {
+    "filename": "brand/logo-primary",
+    "description": "The AlignerArchitects logo (stacked lockup with tagline); full kit in /brand.",
     "tags": ["logo"]
   }
 }

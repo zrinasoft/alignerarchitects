@@ -14,6 +14,8 @@
  *   A short minimum display time and a hard timeout cap mean it can never get
  *   stuck on screen.
  */
+import { SITE } from "@/lib/content";
+
 const READY_EVENT = process.env.NODE_ENV === "production" ? "DOMContentLoaded" : "load";
 const READY_STATE = process.env.NODE_ENV === "production" ? "interactive" : "complete";
 
@@ -59,10 +61,10 @@ export function PageLoader() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             className="aa-logo"
-            src="/images/logo-trim.webp"
-            alt="AlignArchitects"
-            width={320}
-            height={224}
+            src="/images/brand/logo-primary.webp"
+            alt={SITE.name}
+            width={500}
+            height={240}
             fetchPriority="high"
           />
           <div className="aa-bar">
