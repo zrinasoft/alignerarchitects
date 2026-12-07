@@ -33,14 +33,14 @@ band (`app/workflow/page.tsx`), the footer, and the contact page.
   `METRICS.planTurnaround`, `METRICS.marketsServed`, and the workflow SLAs (see table above).
 
 ## Resolved from client content (2026-11-17)
-- `SITE.email` → `info@alignarchitects.site` (updated 2026-11-30) and `SITE.phone` → `+92 300 9472143` (client-provided).
+- `SITE.email` → `info@alignerarchitects.com` (updated 2026-12-07, new domain) and `SITE.phone` → `+92 300 9472143` (client-provided).
   Shown in the Footer (every page) and on Contact; `SITE.phoneHref` holds the tel: form.
 
 ## Other pre-launch checklist
-- `app/layout.tsx` — `metadataBase` is `https://alignarchitect.com`; update to the real domain.
+- Domain: `SITE_URL` in `lib/seo.ts` is `https://alignerarchitects.com` (set 2026-12-07) — drives `metadataBase`, canonicals, OG URLs, sitemap, robots.
 - Add a real Open Graph / social share image (currently text metadata only).
 - **Brand name:** the client logo + both promo banners read **"AlignArchitects"** (plural), but the
-  site copy, metadata, and the `alignarchitect.com` domain use **"AlignArchitect"** (singular) — decide
+  site copy and metadata use **"AlignArchitect"** (singular), and the domain is `alignerarchitects.com` ("Aligner Architects") — decide
   which is canonical and reconcile (the domain is the one piece outside the codebase).
 - Replace the **reconstructed** nav lockup `public/images/logo-horizontal.png` with an official
   horizontal/transparent logo if the client has one; compress the promo banners to WebP and consider a

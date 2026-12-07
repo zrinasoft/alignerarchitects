@@ -11,7 +11,7 @@ export const SITE = {
   name: "AlignArchitect",
   tagline: "Precision digital dentistry & design",
   // Contact details — client-provided (2026-11-17).
-  email: "info@alignarchitects.site",
+  email: "info@alignerarchitects.com",
   phone: "+92 300 9472143",
   /** Digits-only form for tel: links. Keep in sync with `phone`. */
   phoneHref: "+923009472143",

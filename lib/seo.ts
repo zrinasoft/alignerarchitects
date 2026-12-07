@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/content";
 
 /** Production origin — used for canonical URLs, OG URLs, and the sitemap. */
-export const SITE_URL = "https://alignarchitects.site";
+export const SITE_URL = "https://alignerarchitects.com";
 
 export const DEFAULT_TITLE = `${SITE.name} — Digital Dentistry & Precision Design`;
 
